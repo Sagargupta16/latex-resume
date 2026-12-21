@@ -10,10 +10,11 @@ Reconciled 2026-07-03 from INFO.md + Credly + verified PR data. Certifications, 
 |---|---|
 | Full name | Sagar Gupta |
 | Job title on resume | `ProServe (Cloud Consultant) - DevOps/MLOps` (set by Sagar 2026-10-14; use this exact string on every surface) |
-| Summary headline (2026-10-18) | The target job title in bold, then `with 2 years at AWS Professional Services as ProServe (Cloud Consultant) - DevOps/MLOps`. Headlines: general `Cloud & DevOps/MLOps Engineer` (INFO.md bio), devops `DevOps Engineer`, cloud `Cloud Engineer`, mlops `MLOps Engineer`, aiml `ML Engineer`, platform `Platform Engineer`, sde `Software Engineer (full-stack)`, ai-tools `AI Tools & Developer Productivity Engineer`, bigtech `Software Engineer` (bigtech puts the competitive-programming line between the headline and the `Two years at AWS Professional Services as ...` clause). Never `Senior DevOps Consultant` or `Cloud Consultant at AWS` as his title. |
+| Summary headline (2026-10-18) | The target job title in bold, then `with 2+ years at AWS Professional Services as ProServe (Cloud Consultant) - DevOps/MLOps`. Headlines: general `Cloud, DevOps and MLOps Engineer` (his resume of 2026-12-10; its summary reads `with 2+ years at AWS Professional Services in forward-deployed style delivery with customer engineering teams` and drops the `as ...` clause), devops `DevOps Engineer`, cloud `Cloud Engineer`, mlops `MLOps Engineer`, aiml `ML Engineer`, platform `Platform Engineer`, sde `Software Engineer (full-stack)`, ai-tools `AI Tools & Developer Productivity Engineer`, bigtech `Software Engineer` (bigtech puts the competitive-programming line between the headline and the `Two years at AWS Professional Services as ...` clause). Never `Senior DevOps Consultant` or `Cloud Consultant at AWS` as his title. |
 | Job title on portfolio | `ProServe (Cloud Consultant) - DevOps/MLOps at AWS` (`@ AWS` in short labels) |
 | Employer | Amazon Web Services (AWS), Professional Services |
-| Location | `Hyderabad, India` on every surface, including the AWS internship (Mar -- Jul 2024). |
+| Header line | `Cloud, DevOps and MLOps Engineer`, then `AWS Professional Services`, then the location, on every variant (his resume of 2026-12-10). The Experience role line keeps the exact job title above. |
+| Location | `Bengaluru, India` for the header and the current AWS role (his resume of 2026-12-10, after the move in November 2026). The AWS internship (Mar -- Jul 2024) stays `Hyderabad, India`. |
 | Disclaimer | `Personal projects and opinions are my own and do not represent Amazon or AWS.` as a footer on every page of every variant (`common/preamble.tex`, in the bottom margin, so it costs no layout space). |
 | Email | sg85207@gmail.com |
 | Phone | +91-8770532413 |
@@ -29,17 +30,17 @@ Confidentiality (Amazon/AWS rules, 2026-10-24): never name a customer anywhere (
 ### Enterprise customer (Feb 2026 -- Present)
 
 - Role: `Lead DevOps Consultant, Enterprise customer`, the DevOps and IaC lead. Never `sole DevOps consultant`.
-- Generic bullets (lead line plus 2 sub-bullets on every variant): `Built a Terraform landing zone: Organizations OUs, Control Tower, SCPs, tag policies, account baselines and least-privilege deploy roles`; `Automated account vending with Terraform Cloud and OIDC federation`; `Automated network onboarding and tag-based firewall access with Transit Gateway`. devops and platform may add `account baselines with IAM Identity Center, AWS Backup and Systems Manager Patch Manager`.
+- Bullets (his resume of 2026-12-10; lead line plus 3 sub-bullets): `Own the DevOps and infrastructure as code (IaC) lifecycle for a multi-account AWS landing zone: organization design, security and governance controls, Terraform for all infrastructure, and CI/CD pipelines and deployments across all environments, so the customer's team can provision, ship changes and keep security consistent on its own`; `Led network and IaC readiness for every data center migration wave through cutover, and authored or co-authored the designs for the IaC lifecycle, SCPs, tag policies, IPAM, network automation and firewall rules`; `Automated account vending, network onboarding and deployments on Terraform Cloud with OIDC federation, so CI/CD pipelines run without long-lived AWS keys`; `Built the landing zone, network and security Terraform: Control Tower, SCPs, tag policies, Transit Gateway, Direct Connect, VPN, hybrid DNS, VPC IPAM and Network Firewall`. devops and platform add `plus account baselines with IAM Identity Center, AWS Backup and Systems Manager Patch Manager` to the last one; ai-tools and bigtech drop the last one to stay on 2 pages.
 
-### Global financial services customer (Oct 2024 -- Aug 2025)
+### Global financial services customer (Sep 2024 -- Oct 2025)
 
 - Role: `DevOps Consultant, Global financial services customer`.
-- Generic bullets (one bullet, two sentences): `Wrote tested Terraform modules (terraform test, PyTest) for a multi-account landing zone. Worked on preventative security controls and EventBridge-based cross-account automation.`
+- One bullet (his resume of 2026-12-10; dates were Oct 2024 -- Aug 2025 before it): `Built reusable, tested Terraform modules (terraform test, PyTest) that give application teams self-service AWS services with governance guardrails in a multi-account landing zone, with preventive and detective security controls built in, and EventBridge-based cross-account automation. Delivered proofs of concept and knowledge transfer across landing zone, compliance, security and migration workstreams.`
 
-### Financial market infrastructure customer (Aug 2025 -- Nov 2025)
+### Financial market infrastructure customer (Aug 2025 -- Dec 2025)
 
 - Role: `DevOps Consultant, Financial market infrastructure customer`.
-- One bullet on every variant: `Modernized legacy Terraform to cloud-native IaC patterns.` (sde: `Refactored`). Nothing else is on record, so add nothing.
+- One bullet on every variant (his resume of 2026-12-10; the end month was Nov 2025 before it): `Refactored and extended legacy Terraform into cloud-native IaC patterns and ran secure-infrastructure knowledge transfer for the customer's engineers.`
 - IMPORTANT: this engagement MUST appear in every variant that lists the other two (all 9 do); dropping it leaves a 6-month gap Aug 2025 to Feb 2026.
 
 ### Programs and recognition (generic wording only)
@@ -47,15 +48,15 @@ Confidentiality (Amazon/AWS rules, 2026-10-24): never name a customer anywhere (
 The Experience `Internal Impact` bullet (bigtech: the `Talks` and `Programs` lines in `talks.tex`) uses these exact strings. No internal program names, talk titles, event or challenge names, ranks or ticket IDs.
 
 - `AWS Professional Services MLOps SME program graduate` (2025).
-- `AWS technical field community ambassador (AI/ML, DevOps, CloudOps, Agentic AI, Serverless)`. Community list confirmed by Sagar on 2026-10-24.
-- `Anthropic Claude Ambassador (2026)`.
-- `Internal tech talks on Terraform testing and GitOps`.
-- `Associate Speaker Certification (Renewed 2026)` and `Senior Speaker Certification (2026)`.
-- `Security content review qualification (2026)`.
-- `AWS Jam content tester, DevOps and GenAI (2026)`.
+Since his resume of 2026-12-10 the bullet is a lead line plus 3 sub-bullets:
+- Lead: `Built an internal AI architecture agent that draws AWS diagrams and writes design docs, decks, cost estimates and CloudFormation, now installed by 700+ AWS builders in 30+ countries`.
+- `Authored 3 internal AWS Prescriptive Guidance items (2 patterns, 1 guide), co-authored 2 more, wrote an AWS Jam challenge and tested DevOps and GenAI Jam content (2026)`.
+- `AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI), graduate of 2 communities with Gold status, Anthropic Claude Ambassador, and mentor to 4 engineers in a Claude cohort (2026)`.
+- `Reviewed 3 AWS workshops and 4 AWS Prescriptive Guidance items for other authors as a qualified security and content reviewer. Certified internal speaker (senior level), with tech talks on Terraform testing and GitOps (2026)`.
+- Replaced: `Associate Speaker Certification (Renewed 2026)`, `Senior Speaker Certification (2026)`, `Security content review qualification (2026)`, `AWS Jam content tester, DevOps and GenAI (2026)`, and the old community order `(AI/ML, DevOps, CloudOps, Agentic AI, Serverless)`.
 - `AWS Training and Certification subject matter expert contributor` and `AWS early-career technical program graduate` (2024): INFO.md only for now.
-- MLOps Pipeline (SME program, Jun-Aug 2025): SageMaker medical image classification, blue-green endpoints, drift detection. Published as an aws-samples repo, so it stays.
-- Unpublished or internal-only items stay off every surface until they have a public URL: draft or submitted guidance patterns, unpublished blogs, peer reviews, internal tools and projects, internal awards or rankings, utilization figures. No AWS blog post by Sagar exists yet (AWS blog directory search, 2026-10-18).
+- `MLOps SME Program Graduate (Jun -- Aug 2025)` is the Experience label on every variant (his resume of 2026-12-10); general's body: `Completed an intensive AWS MLOps training and assessment program by building a SageMaker image-classification pipeline that trains, gates and deploys models with blue/green canary endpoints, auto-scaling and PSI drift detection, in Terraform and CodePipeline behind CloudFront, API Gateway and Lambda. Published by AWS (aws-samples, MIT-0).` Published as an aws-samples repo, so it stays.
+- Unpublished or internal-only items stay off every surface until they have a public URL: draft or submitted guidance patterns, unpublished blogs, peer reviews, internal tools and projects, internal awards or rankings, utilization figures. Exception, his resume of 2026-12-10: the internal architecture agent with its install count, the guidance items he authored and co-authored, and his review counts, in the exact strings above. No AWS blog post by Sagar exists yet (AWS blog directory search, 2026-10-18).
 
 ## Published AWS samples (verified 2026-10-18 against each repo's main branch)
 
@@ -73,10 +74,10 @@ All three are listed in the `Publications & Recognition` section (bigtech: `Publ
 - Do not claim a model was trained and shipped: the README's September 2026 BreakHis run failed the gates (accuracy 0.76, recall 0.90) and registered nothing. Say the pipeline trains, gates and ships.
 - Security: checkov 0 failed checks in CI (run 37437169016 on `c124044`), every skip documented.
 
-**aws-samples/sample-aws-terraform-org-governance** (main at `c4e0b38`):
+**aws-samples/sample-aws-terraform-org-governance** (main at `1b063ab`, re-read 2026-12-21):
 
 - Policy types: `six policy types` (SCP, RCP, tag, backup, AI services opt-out, chat applications) as 20 policy documents. Never `all six`: the AWS Organizations user guide lists 13 policy types (2 authorization, 11 declarative) as of 2026-10-18.
-- Delegated admin: `15 services` (17 resources in `delegation.tf`, minus the Access Analyzer service-linked role and the Macie management-account enablement).
+- Delegated admin: `14 services` (16 resources in `delegation.tf` at `1b063ab`, minus the Access Analyzer service-linked role and the Macie management-account enablement). Never `15 services`: that was `c4e0b38`.
 - OU tree up to 5 levels, Control Tower baselines parent before child, a 513-entry Control Tower control ID map.
 
 **aws-samples/sample-agentcore-harness-agent-terraform** (main at `bb65454`, published 2026-10-19):
@@ -119,9 +120,9 @@ Also on Credly (not an AWS cert, so the count stays `5x AWS certified`): `Claude
 
 Optional resume additions from learning badges: `Well-Architected Proficient (Jan 2026)`, `AWS AI-DLC Ambassador L100 (Jun 2026)`. Both are current and role-relevant.
 
-## Open source (RECONCILED, verified 2026-10-10, re-checked 2026-11-17)
+## Open source (RECONCILED, verified 2026-10-10, re-checked 2026-11-17 and 2026-12-21)
 
-**Merged (13 PRs, 11 repos):**
+**Merged (14 PRs, 12 repos):**
 1. Apache Airflow #63109 -- 2026-03-23 -- template_fields on SalesforceBulkOperator.
 2. PrefectHQ/prefect #20956 -- 2026-03-04 -- deployment-steps-as-Python doc.
 3. feast-dev/feast #6081 -- 2026-03-16 -- Claude Code agent skills for Feast.
@@ -135,19 +136,20 @@ Optional resume additions from learning badges: `Well-Architected Proficient (Ja
 11. terraform-aws-modules/terraform-aws-atlantis #446 -- 2026-10-08 -- pass service.security_group_egress_rules through to the ECS service security group.
 12. PrefectHQ/prefect #23557 -- 2026-10-24 -- allow the provisioned ECS execution role to create CloudWatch log groups.
 13. terraform-aws-modules/terraform-aws-s3-bucket #416 -- 2026-11-16 -- avoid null filter attribute lookups on Terraform versions before 1.12.
+14. terraform-aws-modules/terraform-aws-dynamodb-table #117 -- 2026-11-25 -- replace deprecated hash_key/range_key with key_schema blocks.
 
-**Co-authored (not counted in the 13):** aws-ia/terraform-aws-vpc #184 -- root-caused the Cloud WAN attachment-replacement bug; fix co-authored into v4.8.0.
+**Co-authored (not counted in the 14):** aws-ia/terraform-aws-vpc #184 -- root-caused the Cloud WAN attachment-replacement bug; fix co-authored into v4.8.0.
 
 **Open:**
 - hashicorp/terraform-provider-aws #46867 -- IoT CloudWatch metric substitution validation.
 
 **Closed unmerged (do NOT list):** aws-cdk #37601, mcp/python-sdk #2446, chroma #6590, dspy #9405.
 
-Canonical resume claim: `13 upstream PRs merged` (since 2026-11-17; it was 11 until Prefect #23557 and s3-bucket #416 merged), with a list like `axios, Apache Airflow, lucide, Prefect, Feast, awslabs/mcp, multer, and others`. Do not quote an open-PR count. Never `7 upstream PRs`, `6 merged` or `11 merged`; all are stale.
+Canonical resume claim: `14 upstream PRs merged` (since 2026-12-21, from the GitHub search API; it was 13 until dynamodb-table #117, which his 2026-12-10 resume did not count yet, and 11 before Prefect #23557 and s3-bucket #416), with a list like `axios, Apache Airflow, lucide, Prefect, Feast, awslabs/mcp, multer, and others`. Do not quote an open-PR count. Never `7 upstream PRs`, `6 merged`, `11 merged` or `13 merged`; all are stale.
 
-**Resume section shape (2026-10-18, count updated 2026-11-17):** header `Open Source Contributions (13 merged upstream)`, then the top 5 behavior fixes with one impact line each, then one `Also merged` line: Prefect (#20956, #23557), Feast, awslabs/agent-plugins (#132, #212), awslabs/mcp, cloudposse tfstate-backend, terraform-aws-modules/s3-bucket (#416), and co-author of the aws-ia/terraform-aws-vpc v4.8.0 fix. Top 5 order: axios, Airflow, lucide, multer, atlantis (devops, cloud and platform lead with atlantis; mlops and aiml lead with Airflow). Prefect, Feast, awslabs/mcp and cloudposse are docs or skill-file PRs, so they stay in the comma line. The open terraform-provider-aws #46867 is off every variant.
+**Resume section shape (2026-10-18, count updated 2026-12-21):** header `Open Source Contributions (14 merged upstream)`, then the top 5 behavior fixes with one impact line each, then one `Also merged` line: Prefect (#20956, #23557), Feast, awslabs/agent-plugins (#132, #212), awslabs/mcp, cloudposse tfstate-backend, terraform-aws-modules (s3-bucket #416, dynamodb-table #117), and `Co-authored the aws-ia/terraform-aws-vpc v4.8.0 fix.` Top 5 order: axios, Airflow, lucide, multer, atlantis (devops, cloud and platform lead with atlantis; mlops and aiml lead with Airflow). Prefect, Feast, awslabs/mcp and cloudposse are docs or skill-file PRs, so they stay in the comma line. The open terraform-provider-aws #46867 is off every variant.
 
-- Star counts (live 2026-10-18): axios 109K, Airflow 47K, lucide 25K, Prefect 24K, multer 12K, awslabs/mcp 9.8K, Feast 7.3K (never `9K`), atlantis 557.
+- Star counts (live 2026-12-21): axios 109K, Airflow 48K, lucide 26K, multer 12K; (live 2026-10-18) Prefect 24K, awslabs/mcp 9.8K, Feast 7.3K (never `9K`), atlantis 557.
 - agent-plugins #132 only moves the defusedxml dependency check after the file-extension check, ending a spurious warning on every Edit/Write. It is **not** a security or XXE fix; never `guard` or `XXE`.
 - Linked issues: axios closes #6721; lucide closes #3485 (a TypeError crash); multer fixes #1419; atlantis closes #444 (v5 replaced custom egress rules with a hardcoded allow-all).
 

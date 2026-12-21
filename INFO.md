@@ -9,7 +9,7 @@ This file contains all personal, professional, and technical information used ac
 | **Name** | Sagar Gupta |
 | **Title** | ProServe (Cloud Consultant) - DevOps/MLOps |
 | **Employer** | Amazon Web Services (AWS) - Professional Services |
-| **Location** | Hyderabad, India |
+| **Location** | Bengaluru, India |
 | **Email** | sg85207@gmail.com |
 | **Phone** | +91-8770532413 |
 | **Portfolio** | [sagargupta.online](https://sagargupta.online/portfolio-react/) |
@@ -23,7 +23,7 @@ This file contains all personal, professional, and technical information used ac
 
 ## Bio
 
-Cloud & DevOps/MLOps Engineer with 2+ years at AWS Professional Services, delivering DevOps engagements for financial-services and other enterprise customers. Currently leading Terraform landing zone work. Built production MLOps pipelines on SageMaker. Author of 3 samples published by AWS (aws-samples). Open source contributor to Apache Airflow, Terraform Provider AWS, and Feast. 5x AWS certified.
+Cloud, DevOps and MLOps Engineer with 2+ years at AWS Professional Services, delivering DevOps engagements for financial-services and other enterprise customers. Currently leading Terraform landing zone work. Built production MLOps pipelines on SageMaker. Author of 3 samples published by AWS (aws-samples). Open source contributor to Apache Airflow, Terraform Provider AWS, and Feast. 5x AWS certified.
 
 ## Education
 
@@ -54,30 +54,33 @@ Cloud & DevOps/MLOps Engineer with 2+ years at AWS Professional Services, delive
 
 ### Amazon Web Services (AWS) - Cloud Consultant (Aug 2024 - Present)
 
-Full-time Cloud Consultant in Professional Services (DevOps/MLOps). Hyderabad, India.
+Full-time Cloud Consultant in Professional Services (DevOps/MLOps). Bengaluru, India.
 
 Customer engagements are described generically (Amazon/AWS confidentiality rules): no customer names, environment or architecture details, programmes, timelines, processes, satisfaction scores or customer-specific metrics, and no statement that customer work used AI tools. See docs/FACTS.md.
 
 #### Engagement 1: Enterprise customer (Feb 2026 - Present)
 **Role: Lead DevOps Consultant (DevOps and IaC lead)**
 
-- Built a Terraform landing zone: Organizations OUs, Control Tower, SCPs, tag policies, account baselines and least-privilege deploy roles
-- Automated account vending with Terraform Cloud and OIDC federation
-- Automated network onboarding and tag-based firewall access with Transit Gateway
+- Own the DevOps and IaC lifecycle for a multi-account AWS landing zone: organization design, security and governance controls, Terraform for all infrastructure, CI/CD pipelines and deployments across all environments
+- Led network and IaC readiness for every data center migration wave through cutover; authored or co-authored the designs for the IaC lifecycle, SCPs, tag policies, IPAM, network automation and firewall rules
+- Automated account vending, network onboarding and deployments on Terraform Cloud with OIDC federation, so CI/CD pipelines run without long-lived AWS keys
+- Built the landing zone, network and security Terraform: Control Tower, SCPs, tag policies, Transit Gateway, Direct Connect, VPN, hybrid DNS, VPC IPAM and Network Firewall
 - Recommendations on cost optimization, HA, and DR
 
-#### Engagement 2: Global financial services customer (Oct 2024 - Aug 2025)
+#### Engagement 2: Global financial services customer (Sep 2024 - Oct 2025)
 **Role: DevOps Consultant**
 
 - Wrote tested Terraform modules (terraform test, PyTest) for a multi-account landing zone
 - Worked on preventative security controls
 - Implemented EventBridge-based cross-account automation patterns
 - Designed self-service capabilities with governance guardrails
+- Delivered proofs of concept and knowledge transfer across landing zone, compliance, security and migration workstreams
 
-#### Engagement 3: Financial market infrastructure customer (Aug 2025 - Nov 2025)
+#### Engagement 3: Financial market infrastructure customer (Aug 2025 - Dec 2025)
 **Role: DevOps Consultant**
 
-- Refactored legacy Terraform, modernizing it to cloud-native IaC patterns
+- Refactored and extended legacy Terraform into cloud-native IaC patterns
+- Ran secure-infrastructure knowledge transfer for the customer's engineers
 
 #### Internal: MLOps Pipeline (SME program, Jun 2025 - Aug 2025)
 
@@ -90,13 +93,14 @@ Customer engagements are described generically (Amazon/AWS confidentiality rules
 #### Programs & Recognition (generic wording only)
 
 - AWS Professional Services MLOps SME program graduate (2025)
-- AWS technical field community ambassador (AI/ML, DevOps, CloudOps, Agentic AI, Serverless)
-- Anthropic Claude Ambassador (2026)
-- Associate Speaker Certification (Renewed 2026); Senior Speaker Certification (2026)
-- Internal tech talks on Terraform testing and GitOps
+- Built an internal AI architecture agent that draws AWS diagrams and writes design docs, decks, cost estimates and CloudFormation, installed by 700+ AWS builders in 30+ countries
+- Authored 3 internal AWS Prescriptive Guidance items (2 patterns, 1 guide), co-authored 2 more; wrote an AWS Jam challenge
+- AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI), graduate of 2 communities with Gold status
+- Anthropic Claude Ambassador (2026); mentor to 4 engineers in a Claude cohort (2026)
+- Certified internal speaker (senior level), with tech talks on Terraform testing and GitOps (2026)
+- Reviewed 3 AWS workshops and 4 AWS Prescriptive Guidance items for other authors as a qualified security and content reviewer
 - AWS Training and Certification subject matter expert contributor
-- Security content review qualification (2026)
-- AWS Jam content tester, DevOps and GenAI (2026)
+- Tested DevOps and GenAI Jam content (2026)
 
 ### Amazon Web Services (AWS) - Intern (Mar 2024 - Jul 2024)
 
@@ -146,7 +150,7 @@ Non-AWS badge: Claude Partner Badge - Claude Code (Anthropic), issued Sep 2026, 
 
 ## Open Source Contributions
 
-_PR status verified against the GitHub API on 2026-10-10, re-checked 2026-11-17. Only PRs confirmed `merged: true` are listed as merged. Resume claim: `13 upstream PRs merged`, no open-PR count._
+_PR status verified against the GitHub API on 2026-10-10, re-checked 2026-11-17 and 2026-12-21. Only PRs confirmed `merged: true` are listed as merged. Resume claim: `14 upstream PRs merged`, no open-PR count._
 
 ### Merged (verified)
 
@@ -165,8 +169,9 @@ _PR status verified against the GitHub API on 2026-10-10, re-checked 2026-11-17.
 | 11 | terraform-aws-modules/terraform-aws-atlantis | -- | [#446](https://github.com/terraform-aws-modules/terraform-aws-atlantis/pull/446) | 2026-10-08 | Pass service.security_group_egress_rules through to the ECS service security group |
 | 12 | PrefectHQ/prefect | -- | [#23557](https://github.com/PrefectHQ/prefect/pull/23557) | 2026-10-24 | Allow the provisioned ECS execution role to create CloudWatch log groups |
 | 13 | terraform-aws-modules/terraform-aws-s3-bucket | -- | [#416](https://github.com/terraform-aws-modules/terraform-aws-s3-bucket/pull/416) | 2026-11-16 | Avoid null filter attribute lookups on Terraform versions before 1.12 |
+| 14 | terraform-aws-modules/terraform-aws-dynamodb-table | -- | [#117](https://github.com/terraform-aws-modules/terraform-aws-dynamodb-table/pull/117) | 2026-11-25 | Replace deprecated hash_key/range_key with key_schema blocks |
 
-### Co-authored (not counted in the 13)
+### Co-authored (not counted in the 14)
 
 - aws-ia/terraform-aws-vpc [#184](https://github.com/aws-ia/terraform-aws-vpc/pull/184) -- root-caused the Cloud WAN attachment-replacement bug; fix co-authored into v4.8.0
 
@@ -315,10 +320,11 @@ Git, VS Code, Jupyter Notebook, Postman, Figma, SonarQube, Linux
 - 2+ years at AWS Professional Services
 - 5 industry certifications (all AWS; HashiCorp Terraform Associate expired 2026-09-10)
 - 12 AWS knowledge badges
-- AWS technical field community ambassador (AI/ML, DevOps, CloudOps, Agentic AI, Serverless)
+- AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI)
+- Internal AI architecture agent installed by 700+ AWS builders in 30+ countries
 - Internal tech talks on Terraform testing and GitOps
 - 3 samples published by AWS (aws-samples)
-- Open source PRs: 13 merged upstream (axios, Airflow, lucide, Prefect x2, Feast, awslabs/mcp, cloudposse, awslabs/agent-plugins x2, multer, terraform-aws-atlantis, terraform-aws-s3-bucket), plus 1 co-authored fix (aws-ia/terraform-aws-vpc) -- verified 2026-11-17
+- Open source PRs: 14 merged upstream (axios, Airflow, lucide, Prefect x2, Feast, awslabs/mcp, cloudposse, awslabs/agent-plugins x2, multer, terraform-aws-atlantis, terraform-aws-s3-bucket, terraform-aws-dynamodb-table), plus 1 co-authored fix (aws-ia/terraform-aws-vpc) -- verified 2026-12-21
 - 40+ projects built
 - 2000+ coding problems solved
 - LeetCode Guardian (2166 peak rating, top 1.1%)
