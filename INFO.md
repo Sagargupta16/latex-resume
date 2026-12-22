@@ -93,7 +93,7 @@ Customer engagements are described generically (Amazon/AWS confidentiality rules
 #### Programs & Recognition (generic wording only)
 
 - AWS Professional Services MLOps SME program graduate (2025)
-- Built an internal AI architecture agent that draws AWS diagrams and writes design docs, decks, cost estimates and CloudFormation, installed by 700+ AWS builders in 30+ countries
+- Built an internal AI architecture agent that draws AWS diagrams and writes design docs, decks, cost estimates and CloudFormation, installed by 800+ AWS builders in 30+ countries
 - Authored 3 internal AWS Prescriptive Guidance items (2 patterns, 1 guide), co-authored 2 more; wrote an AWS Jam challenge
 - AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI), graduate of 2 communities with Gold status
 - Anthropic Claude Ambassador (2026); mentor to 4 engineers in a Claude cohort (2026)
@@ -321,7 +321,7 @@ Git, VS Code, Jupyter Notebook, Postman, Figma, SonarQube, Linux
 - 5 industry certifications (all AWS; HashiCorp Terraform Associate expired 2026-09-10)
 - 12 AWS knowledge badges
 - AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI)
-- Internal AI architecture agent installed by 700+ AWS builders in 30+ countries
+- Internal AI architecture agent installed by 800+ AWS builders in 30+ countries
 - Internal tech talks on Terraform testing and GitOps
 - 3 samples published by AWS (aws-samples)
 - Open source PRs: 14 merged upstream (axios, Airflow, lucide, Prefect x2, Feast, awslabs/mcp, cloudposse, awslabs/agent-plugins x2, multer, terraform-aws-atlantis, terraform-aws-s3-bucket, terraform-aws-dynamodb-table), plus 1 co-authored fix (aws-ia/terraform-aws-vpc) -- verified 2026-12-21
