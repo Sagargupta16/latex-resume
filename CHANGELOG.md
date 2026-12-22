@@ -9,6 +9,10 @@ All notable changes to this resume are documented here.
 
 Use `[major]` or `[minor]` in commit messages to control version bumps. Default is patch.
 
+## [1.5.1] - 2026-12-22
+
+- fix: current user count for the internal agent and ledger sync page and tool counts (#29)
+
 ## [1.5.0] - 2026-12-21
 
 - feat: bengaluru, new engagement and internal impact wording, 14 merged upstream prs on every variant [minor] (#28)
