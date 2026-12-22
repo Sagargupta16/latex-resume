@@ -14,7 +14,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{textcomp}
-\usepackage[sfdefault]{carlito}
+\usepackage[sfdefault,lining]{carlito}
 \usepackage{xcolor}
 \usepackage{float}
 \usepackage{ragged2e}
@@ -31,6 +31,15 @@
 % Without these, `--` extracts as U+00AD (soft-hyphen) and gets stripped by ATS normalizers.
 \input{glyphtounicode}
 \pdfgentounicode=1
+
+% ATS and AI readers: "Certified" with an fi ligature extracts as U+FB01, so a
+% keyword search misses it. Turn off the f ligatures only (`--` must still make
+% an en dash), and never hyphenate, or "Kubernetes" extracts as "Ku- bernetes".
+\usepackage{microtype}
+\DisableLigatures[f]{encoding=*,family=*}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
 
 \geometry{left=1.4cm, top=0.9cm, right=1.4cm, bottom=0.9cm, footskip=14pt}
 
@@ -61,7 +70,7 @@
         \small\textbf{#1} & {\footnotesize{#3}} \vspace{-1mm} \\
         \footnotesize{\textit{#2}} & \footnotesize{#4}
     \end{tabular*}
-    \vspace{-5mm}
+    \vspace{-4.4mm}
 }
 
 \newcommand{\resumeEdu}[4]{
@@ -83,7 +92,7 @@
 }
 
 % ATS-friendly bullet marker for experience items. `\textbullet` extracts cleanly
-% as a real bullet character; `$\diamond$` extracts as an empty string.
+% as a real bullet character; `$\diamond$` and `$\circ$` extract as math symbols.
 \newcommand{\resumeBullet}{\item[\textbullet]}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm,itemsep=0mm]}
