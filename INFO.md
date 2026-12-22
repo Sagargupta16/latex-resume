@@ -23,7 +23,7 @@ This file contains all personal, professional, and technical information used ac
 
 ## Bio
 
-Cloud, DevOps and MLOps Engineer with 2+ years at AWS Professional Services, delivering DevOps engagements for financial-services and other enterprise customers. Currently leading Terraform landing zone work. Built production MLOps pipelines on SageMaker. Author of 3 samples published by AWS (aws-samples). Open source contributor to Apache Airflow, Terraform Provider AWS, and Feast. 5x AWS certified.
+Cloud, DevOps and MLOps Engineer with 2+ years at AWS Professional Services, delivering DevOps engagements for financial-services and other enterprise customers. Currently leading Terraform landing zone work. Built production MLOps pipelines on SageMaker. Author of 3 solutions published under aws-samples. Open source contributor to Apache Airflow, Terraform Provider AWS, and Feast. 5x AWS certified.
 
 ## Education
 
@@ -62,7 +62,7 @@ Customer engagements are described generically (Amazon/AWS confidentiality rules
 **Role: Lead DevOps Consultant (DevOps and IaC lead)**
 
 - Own the DevOps and IaC lifecycle for a multi-account AWS landing zone: organization design, security and governance controls, Terraform for all infrastructure, CI/CD pipelines and deployments across all environments
-- Led network and IaC readiness for every data center migration wave through cutover; authored or co-authored the designs for the IaC lifecycle, SCPs, tag policies, IPAM, network automation and firewall rules
+- Led network and IaC readiness for migrations from design through cutover; authored or co-authored the designs for the IaC lifecycle, SCPs, tag policies, IPAM, network automation and firewall rules
 - Automated account vending, network onboarding and deployments on Terraform Cloud with OIDC federation, so CI/CD pipelines run without long-lived AWS keys
 - Built the landing zone, network and security Terraform: Control Tower, SCPs, tag policies, Transit Gateway, Direct Connect, VPN, hybrid DNS, VPC IPAM and Network Firewall
 - Recommendations on cost optimization, HA, and DR
@@ -323,7 +323,7 @@ Git, VS Code, Jupyter Notebook, Postman, Figma, SonarQube, Linux
 - AWS technical field community ambassador (DevOps, CloudOps, AI/ML, Serverless, Agentic AI)
 - Internal AI architecture agent installed by 800+ AWS builders in 30+ countries
 - Internal tech talks on Terraform testing and GitOps
-- 3 samples published by AWS (aws-samples)
+- 3 solutions published under aws-samples
 - Open source PRs: 14 merged upstream (axios, Airflow, lucide, Prefect x2, Feast, awslabs/mcp, cloudposse, awslabs/agent-plugins x2, multer, terraform-aws-atlantis, terraform-aws-s3-bucket, terraform-aws-dynamodb-table), plus 1 co-authored fix (aws-ia/terraform-aws-vpc) -- verified 2026-12-21
 - 40+ projects built
 - 2000+ coding problems solved
