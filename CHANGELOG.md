@@ -9,6 +9,10 @@ All notable changes to this resume are documented here.
 
 Use `[major]` or `[minor]` in commit messages to control version bumps. Default is patch.
 
+## [1.6.1] - 2026-12-30
+
+- docs: use the new names of two projects (#32)
+
 ## [1.6.0] - 2026-12-22
 
 - feat: resume reads cleanly for ats and ai tools, plainer general wording and current project numbers [minor] (#30)
