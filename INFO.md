@@ -222,11 +222,10 @@ Verified `merged: false`. Kept here so they are never re-added to a resume by mi
 |---------|-------------|-------|
 | **claude-skills** | Plugin marketplace for Claude Code - 16 plugins | [GitHub](https://github.com/Sagargupta16/claude-skills) |
 | **claude-cost-optimizer** | Save 30-60% on Claude costs | [GitHub](https://github.com/Sagargupta16/claude-cost-optimizer), [Live](https://sagargupta.online/claude-cost-optimizer/) |
-| **claude-code-recipes** | 50+ copy-paste recipes for Claude Code | [GitHub](https://github.com/Sagargupta16/claude-code-recipes) |
+| **agent-recipes** | Copy-paste recipes for AI coding agents (Claude Code, Codex, Cursor, Copilot) | [GitHub](https://github.com/Sagargupta16/agent-recipes) |
 | **awesome-mcp-servers** | Curated list of MCP servers, tools, and resources | [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) |
 | **mcp-toolkit** | Production-ready middleware for MCP servers | [GitHub](https://github.com/Sagargupta16/mcp-toolkit) |
 | **deploy-guide** | 25+ platform deployment guides | [GitHub](https://github.com/Sagargupta16/deploy-guide) |
-| **agent-recipes** | Copy-paste AI agent workflows | [GitHub](https://github.com/Sagargupta16/agent-recipes) |
 | **ai-git-hooks** | AI-powered git hooks for code review and security | [GitHub](https://github.com/Sagargupta16/ai-git-hooks) |
 | **credly-badge-readme-action** | GitHub Action to auto-sync Credly badges to README | [GitHub](https://github.com/Sagargupta16/credly-badge-readme-action) |
 
