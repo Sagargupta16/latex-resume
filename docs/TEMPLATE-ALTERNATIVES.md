@@ -30,7 +30,7 @@ Migration path (5-8 steps):
 2. Diff `common/preamble.tex` against latest sb2nov `resume.tex` head -- copy any new macros or spacing fixes.
 3. Keep `\usepackage[sfdefault]{carlito}` and the `glyphtounicode` block Sagar already has -- both survive.
 4. Keep the 9-variant `variants/*/resume-*.tex` layout unchanged (sb2nov uses one file, Sagar's modular split is strictly additive).
-5. Recompile all 9 variants locally: `bash build.sh`.
+5. Recompile all 10 variants locally: `bash build.sh`.
 6. `pdftotext -layout` each PDF; grep for `\xAD` (soft-hyphen leak) and `\uF0`-range PUA (icon garbage). Should be clean already.
 7. Update `common/preamble.tex` header comment to credit sb2nov, drop the Jake reference.
 8. Push, let GHA compile, tag `v3.x-sb2nov-refresh`.

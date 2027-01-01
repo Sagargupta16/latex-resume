@@ -55,6 +55,7 @@ jobs:
             [platform]=variants/platform/resume-platform.tex
             [ai-tools]=variants/ai-tools/resume-ai-tools.tex
             [bigtech]=variants/bigtech/resume-bigtech.tex
+            [fde]=variants/fde/resume-fde.tex
           )
           for slug in "${!ROOTS[@]}"; do
             root="${ROOTS[$slug]}"

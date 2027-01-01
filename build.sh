@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build all 9 resume variants locally
+# Build all 10 resume variants locally
 # Requires pdflatex (MiKTeX or TeX Live)
 
 set -e
@@ -19,11 +19,12 @@ declare -A TEX=(
   [platform]=resume-platform.tex
   [ai-tools]=resume-ai-tools.tex
   [bigtech]=resume-bigtech.tex
+  [fde]=resume-fde.tex
 )
 
 FAILED=()
 
-for slug in general devops cloud mlops aiml sde platform ai-tools bigtech; do
+for slug in general devops cloud mlops aiml sde platform ai-tools bigtech fde; do
   dir="$ROOT/variants/$slug"
   tex="${TEX[$slug]}"
   name="${tex%.tex}"

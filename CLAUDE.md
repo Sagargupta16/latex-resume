@@ -2,14 +2,14 @@
 
 > Stacks on the workspace root `CLAUDE.md`, which loads by itself. Only what the code does not show.
 
-Public LaTeX resume: nine role variants under `variants/` built from shared files in `common/`. The general variant is released as `resume.pdf`; the other eight are committed to `builds/`.
+Public LaTeX resume: ten role variants under `variants/` built from shared files in `common/`. The general variant is released as `resume.pdf`; the other nine are committed to `builds/`.
 
 `docs/FACTS.md` is the source of truth for every title, date, number and wording. Read it before changing content; the facts in it come from Sagar.
 
 ## Run and check
 
 ```
-./build.sh                  # all nine variants (Git Bash; MiKTeX is installed)
+./build.sh                  # all ten variants (Git Bash; MiKTeX is installed)
 pdflatex resume.tex         # one variant, from inside variants/general (others: resume-<slug>.tex)
 ```
 

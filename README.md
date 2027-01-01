@@ -1,6 +1,6 @@
 # latex-resume
 
-LaTeX resume with 9 role-targeted variants and automated PDF compilation via GitHub Actions.
+LaTeX resume with 10 role-targeted variants and automated PDF compilation via GitHub Actions.
 
 ## Download
 
@@ -21,12 +21,13 @@ LaTeX resume with 9 role-targeted variants and automated PDF compilation via Git
 | **Platform** | Internal tooling, governance | [resume-platform.pdf](../../raw/main/builds/resume-platform.pdf) |
 | **AI Tools** | AI agents, MCP, developer tooling | [resume-ai-tools.pdf](../../raw/main/builds/resume-ai-tools.pdf) |
 | **Big Tech** | FAANG/AI-lab SWE -- OSS + DSA forward | [resume-bigtech.pdf](../../raw/main/builds/resume-bigtech.pdf) |
+| **FDE** | Forward deployed engineering: customer delivery, AI agents | [resume-fde.pdf](../../raw/main/builds/resume-fde.pdf) |
 
 ## Quick Start
 
 1. Edit files in `common/` (shared) or `variants/<role>/` (role-specific)
 2. Push to `main`
-3. All 9 PDFs auto-compile. General goes to [Releases](../../releases/tag/latest), variants to `builds/`.
+3. All 10 PDFs auto-compile. General goes to [Releases](../../releases/tag/latest), variants to `builds/`.
 
 ## Architecture
 
@@ -38,7 +39,7 @@ common/                     # Shared sections (edit once, used by all variants)
   education.tex             # Degrees
   certifications.tex        # 5 AWS certs
 
-variants/                   # Role-specific content (9 variants)
+variants/                   # Role-specific content (10 variants)
   general/                  # Default resume (versioned releases)
     resume.tex              # Main file - inputs common/body + local sections
     summary.tex, experience.tex, skills.tex, projects.tex, oss.tex, achievements.tex
@@ -52,6 +53,7 @@ variants/                   # Role-specific content (9 variants)
   platform/
   ai-tools/
   bigtech/                  # Uses letterpaper (FAANG US-recruiter default); others use A4
+  fde/
 
 builds/                     # Compiled variant PDFs (auto-committed)
 resume.pdf                  # Compiled general (root, released)
@@ -59,18 +61,18 @@ resume-old/                 # Archived previous general PDFs (last 6 kept, older
 cover-letters/              # Cover letter template (real letters .gitignored)
 ```
 
-All 9 variants share the same section order, wired via `common/body.tex`:
+All 10 variants share the same section order, wired via `common/body.tex`:
 
 ```
 Summary -> Experience -> Publications & Recognition -> Certifications -> Projects -> Open Source -> Education -> Skills
 ```
 
-On 8 variants `achievements.tex` renders `Publications & Recognition` right after Experience: the three AWS-published samples plus one LeetCode line (sde adds Kick Start). College contests and hackathons are off the resume and stay on the portfolio. `bigtech` swaps in `Publications & Talks` (`talks.tex`) at that slot via `\variantPublications`, and appends its `achievements.tex` (`Competitive Programming`) after Skills via `\variantExtraSections`. Education sits below Projects and Open Source, since two years of AWS work now lead. Each summary opens with the target job title in bold (DevOps Engineer, Platform Engineer, ...); the role line in Experience keeps the exact AWS title. `ai-tools` adds the Anthropic Claude Code partner badge to the certifications line via `\variantCertExtra`; it is not counted in the 5 AWS certifications. Open Source lists the top 5 merged fixes, then one `Also merged` line. Customer engagements use generic descriptors only (no customer names or customer-specific details), and every page carries the footer `Personal projects and opinions are my own and do not represent Amazon or AWS.` Each variant's main `.tex` sets up preamble + paper size, then `\input{../../common/body}` handles the rest.
+On 9 variants `achievements.tex` renders `Publications & Recognition` right after Experience: the three AWS-published samples plus one LeetCode line (sde adds Kick Start). College contests and hackathons are off the resume and stay on the portfolio. `bigtech` swaps in `Publications & Talks` (`talks.tex`) at that slot via `\variantPublications`, and appends its `achievements.tex` (`Competitive Programming`) after Skills via `\variantExtraSections`. Education sits below Projects and Open Source, since two years of AWS work now lead. Each summary opens with the target job title in bold (DevOps Engineer, Platform Engineer, ...); the role line in Experience keeps the exact AWS title. `ai-tools` adds the Anthropic Claude Code partner badge to the certifications line via `\variantCertExtra`; it is not counted in the 5 AWS certifications. Open Source lists the top 5 merged fixes, then one `Also merged` line. Customer engagements use generic descriptors only (no customer names or customer-specific details), and every page carries the footer `Personal projects and opinions are my own and do not represent Amazon or AWS.` Each variant's main `.tex` sets up preamble + paper size, then `\input{../../common/body}` handles the rest.
 
 ## How It Works
 
 ```
-Push .tex files -> GitHub Action triggers -> Compiles all 9 variants
+Push .tex files -> GitHub Action triggers -> Compiles all 10 variants
                                           -> General PDF -> root + release
                                           -> Variant PDFs -> builds/
                                           -> Archives old general PDF
@@ -109,7 +111,7 @@ Or use VS Code with the [LaTeX Workshop](https://marketplace.visualstudio.com/it
 
 ## Deployment
 
-Push to `main` -> GitHub Actions builds all 9 PDFs, commits them back, and cuts a new versioned release with `latest` tag realigned.
+Push to `main` -> GitHub Actions builds all 10 PDFs, commits them back, and cuts a new versioned release with `latest` tag realigned.
 
 ### Archive policy
 
