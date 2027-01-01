@@ -1,18 +1,18 @@
 # Resume & Job-Search Skills
 
-Repo-local Claude Code skills for the job-search workflow, living in [`.claude/skills/`](../.claude/skills/). They auto-load when a Claude Code session runs from this repo root; invoke any with the `Skill` tool or `/<name>`.
+Repo-local Claude Code skills for the job-search workflow, living in `.claude/skills/`. They auto-load when a Claude Code session runs from this repo root; invoke any with the `Skill` tool or `/<name>`.
 
 All five are grounded in two sources of truth and must never fabricate:
 - [INFO.md](../INFO.md) -- the complete factual profile (experience, certs, OSS, projects, metrics).
-- [voice-principles.md](../../../.claude/resources/voice-principles.md) -- how to write as Sagar (resume + outreach register).
+- `voice-principles.md` -- how to write as Sagar (resume + outreach register).
 
 | Skill | Use when you... | Edits / outputs |
 |-------|-----------------|-----------------|
-| [`tailor-variant`](../.claude/skills/tailor-variant/SKILL.md) | Have a JD and want the resume matched to it | Picks 1 of 9 variants, rewrites `variants/<slug>/*.tex`, recompiles |
-| [`ats-optimize`](../.claude/skills/ats-optimize/SKILL.md) | Want a keyword-coverage score vs a posting | Coverage report + honest gap list + suggested bullet edits |
-| [`cover-letter`](../.claude/skills/cover-letter/SKILL.md) | Need a company/role cover letter | New `cover-letters/<company>-<role>.tex` from the template, compiled |
-| [`recruiter-outreach`](../.claude/skills/recruiter-outreach/SKILL.md) | Need a recruiter/referral message | Plain-text LinkedIn DM / cold email / referral ask in Sagar's voice |
-| [`interview-prep`](../.claude/skills/interview-prep/SKILL.md) | Have an interview booked | STAR stories, system-design drills, company-specific prep (chat / scratch file) |
+| `tailor-variant` | Have a JD and want the resume matched to it | Picks 1 of 9 variants, rewrites `variants/<slug>/*.tex`, recompiles |
+| `ats-optimize` | Want a keyword-coverage score vs a posting | Coverage report + honest gap list + suggested bullet edits |
+| `cover-letter` | Need a company/role cover letter | New `cover-letters/<company>-<role>.tex` from the template, compiled |
+| `recruiter-outreach` | Need a recruiter/referral message | Plain-text LinkedIn DM / cold email / referral ask in Sagar's voice |
+| `interview-prep` | Have an interview booked | STAR stories, system-design drills, company-specific prep (chat / scratch file) |
 
 ## End-to-end application flow
 
