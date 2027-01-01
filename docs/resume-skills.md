@@ -8,7 +8,7 @@ All five are grounded in two sources of truth and must never fabricate:
 
 | Skill | Use when you... | Edits / outputs |
 |-------|-----------------|-----------------|
-| `tailor-variant` | Have a JD and want the resume matched to it | Picks 1 of 9 variants, rewrites `variants/<slug>/*.tex`, recompiles |
+| `tailor-variant` | Have a JD and want the resume matched to it | Picks 1 of 10 variants, rewrites `variants/<slug>/*.tex`, recompiles |
 | `ats-optimize` | Want a keyword-coverage score vs a posting | Coverage report + honest gap list + suggested bullet edits |
 | `cover-letter` | Need a company/role cover letter | New `cover-letters/<company>-<role>.tex` from the template, compiled |
 | `recruiter-outreach` | Need a recruiter/referral message | Plain-text LinkedIn DM / cold email / referral ask in Sagar's voice |
